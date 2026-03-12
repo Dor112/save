@@ -1,0 +1,132 @@
+{
+  "subscriptions": {
+    "1421612633": [
+      "fns_docs",
+      "fns_letters",
+      "fns_normativ",
+      "na",
+      "na_vr",
+      "pravo_cbr",
+      "pravo_fas",
+      "pravo_government",
+      "pravo_president",
+      "pravo_rkn",
+      "pravo_rospotreb",
+      "project"
+    ]
+  },
+  "last_links": {
+    "na_vr": [
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7461",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7466",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7465",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7463",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7471",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7464",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7472",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7470",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7462",
+      "https://cbr.ru/Queries/UniDbQuery/File/90134/7467"
+    ],
+    "project": [
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6701",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6700",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6699",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6698",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6702",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6697",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6694",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6649",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6692",
+      "https://www.cbr.ru/project_na/?tab.current=t2#a_6696"
+    ],
+    "na": [
+      "https://cbr.ru/Crosscut/LawActs/File/12152",
+      "https://cbr.ru/Crosscut/LawActs/File/12154",
+      "https://cbr.ru/Crosscut/LawActs/File/12146",
+      "https://cbr.ru/Crosscut/LawActs/File/12155",
+      "https://cbr.ru/Crosscut/LawActs/File/12150",
+      "https://cbr.ru/Crosscut/LawActs/File/12145",
+      "https://cbr.ru/Crosscut/LawActs/File/12142",
+      "https://cbr.ru/Crosscut/LawActs/File/12151",
+      "https://cbr.ru/Crosscut/LawActs/File/12153"
+    ],
+    "fns_letters": [
+      "https://www.nalog.gov.ru/rn77/about_fts/about_nalog/16597948/"
+    ],
+    "fns_normativ": [
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605955/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16608695/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16606743/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16602546/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605994/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16604473/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16599721/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16604707/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605996/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16606616/"
+    ],
+    "fns_docs": [
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16601183/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16606357/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16601236/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16603597/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605180/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16606641/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16603601/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16603634/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605184/",
+      "https://www.nalog.gov.ru/rn77/about_fts/docs/16605173/"
+    ],
+    "pravo_president": [
+      "http://publication.pravo.gov.ru/document/0001202603110002",
+      "http://publication.pravo.gov.ru/document/0001202603090002",
+      "http://publication.pravo.gov.ru/document/0001202603090003",
+      "http://publication.pravo.gov.ru/document/0001202603080011",
+      "http://publication.pravo.gov.ru/document/0001202603080010",
+      "http://publication.pravo.gov.ru/document/0001202603080008",
+      "http://publication.pravo.gov.ru/document/0001202603120001",
+      "http://publication.pravo.gov.ru/document/0001202603090001",
+      "http://publication.pravo.gov.ru/document/0001202603080007",
+      "http://publication.pravo.gov.ru/document/0001202603080009"
+    ],
+    "pravo_government": [
+      "http://publication.pravo.gov.ru/document/0001202603110015",
+      "http://publication.pravo.gov.ru/document/0001202603110013",
+      "http://publication.pravo.gov.ru/document/0001202603070006",
+      "http://publication.pravo.gov.ru/document/0001202603100015",
+      "http://publication.pravo.gov.ru/document/0001202603070013",
+      "http://publication.pravo.gov.ru/document/0001202603100014",
+      "http://publication.pravo.gov.ru/document/0001202603110016",
+      "http://publication.pravo.gov.ru/document/0001202603100013",
+      "http://publication.pravo.gov.ru/document/0001202603100012",
+      "http://publication.pravo.gov.ru/document/0001202603110014"
+    ],
+    "pravo_cbr": [
+      "http://publication.pravo.gov.ru/document/0001202207190003",
+      "http://publication.pravo.gov.ru/document/0001202001270009",
+      "http://publication.pravo.gov.ru/document/0001202509260016",
+      "http://publication.pravo.gov.ru/document/0001202201190021",
+      "http://publication.pravo.gov.ru/document/0001201901250031",
+      "http://publication.pravo.gov.ru/document/0001202005180037",
+      "http://publication.pravo.gov.ru/document/0001201901170015",
+      "http://publication.pravo.gov.ru/document/0001202410170005",
+      "http://publication.pravo.gov.ru/document/0001202104290058",
+      "http://publication.pravo.gov.ru/document/0001202108090022"
+    ],
+    "pravo_fas": [
+      "http://publication.pravo.gov.ru/document/0001202602270003",
+      "http://publication.pravo.gov.ru/document/0001202602190021",
+      "http://publication.pravo.gov.ru/document/0001202602270046",
+      "http://publication.pravo.gov.ru/document/0001202602180003",
+      "http://publication.pravo.gov.ru/document/0001202602200018",
+      "http://publication.pravo.gov.ru/document/0001202602260015",
+      "http://publication.pravo.gov.ru/document/0001202603060003",
+      "http://publication.pravo.gov.ru/document/0001202603060006",
+      "http://publication.pravo.gov.ru/document/0001202602260018",
+      "http://publication.pravo.gov.ru/document/0001202602240002"
+    ],
+    "pravo_rkn": [],
+    "pravo_rospotreb": []
+  }
+}
